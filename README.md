@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://github.com/satriazoid">
-    <img src=".image/Banner-profile.png" alt="Satria Alfarizki" width="100%" style="border-radius: 5px;"/>
+    <img src=".image/Banner-2.png" alt="Satria Alfarizki" width="100%" style="border-radius: 5px;"/>
   </a>
 </p>
 
